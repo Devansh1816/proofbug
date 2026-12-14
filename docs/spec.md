@@ -15,6 +15,7 @@ Bug reports often omit the context developers need to reproduce an issue. ProofB
 - Client-side validation for required fields and a valid page URL.
 - Generate and download `report.md`, including a word count.
 - Generate and download a Playwright test file using the supplied URL and report details as a starting point.
+- Optionally list one Playwright click or fill action per line; unsupported or blank lines must mark the generated test as needing a fix.
 - Clear form and download actions; works without an account, backend, or paid API.
 
 ## Out of scope
